@@ -68,3 +68,7 @@ python3 Tools/fetch_pubchem.py
 ## ライセンス
 
 [MIT License](LICENSE)（構造データは PubChem によるものです）
+
+---
+
+<p align="center"><sub>POWERED BY CLAUDE CODE</sub></p>
